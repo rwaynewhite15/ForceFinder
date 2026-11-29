@@ -62,6 +62,22 @@
     hq: { label: "Command headquarters", shape: "hq" },
     overseas: { label: "Overseas base", shape: "access" },
   };
+  // Cybersecurity layer (data/cyber.js): one colour per kind of incident.
+  const CYBER_KINDS = {
+    sabotage: { label: "Sabotage of physical systems", color: "#ff3b6b" },
+    intrusion: { label: "Intrusion / data theft", color: "#22d3ee" },
+    ransomware: { label: "Ransomware / extortion", color: "#f5a524" },
+    disruption: { label: "Disruption (DDoS, fake alerts)", color: "#a3e635" },
+    outage: { label: "Outage, not a cyberattack", color: "#94a3b8" },
+    warning: { label: "Official warning / attribution", color: "#e2e8f0" },
+  };
+  const CYBER_ATTR = {
+    official: "Attributed by a government",
+    suspected: "Suspected, not proven",
+    claimed: "Claimed, unconfirmed",
+    unknown: "Not attributed",
+    "not-cyber": "Investigators found no cyberattack",
+  };
   // Events this close to the newest event in the data get a pulsing ring.
   const PULSE_DAYS = 3;
   const DAY_MS = 86400000;
@@ -73,6 +89,7 @@
   const GROUPS = window.FF_GROUPS || [];
   const STATE_FORCES = window.FF_STATE_FORCES || [];
   const GROUP_INFO = window.FF_GROUP_INFO || {};
+  const CYBER = window.FF_CYBER || [];
   const groupColor = (g) => GROUP_COLORS[g] || "#e6e9ef";
 
   // ---------------------------------------------------------------- icons
@@ -269,6 +286,24 @@
     });
   }
 
+  // Cyber incident: diamond in the kind's colour with a dark "</>" mark.
+  function cyberIcon(kind, size = 20) {
+    return canvasIcon(`cy|${kind}|${size}`, size, (g, s) => {
+      const m = s / 2, r = s / 2 - 1.5;
+      g.beginPath();
+      g.moveTo(m, m - r); g.lineTo(m + r, m); g.lineTo(m, m + r); g.lineTo(m - r, m); g.closePath();
+      g.fillStyle = (CYBER_KINDS[kind] || CYBER_KINDS.intrusion).color; g.fill();
+      g.lineWidth = 1.5; g.strokeStyle = "#0b0e12"; g.stroke();
+      g.strokeStyle = "#0b0e12"; g.lineWidth = Math.max(1.2, s * 0.08); g.lineCap = "round";
+      const w = s * 0.13;
+      g.beginPath();
+      g.moveTo(m - w, m - w); g.lineTo(m - 2 * w, m); g.lineTo(m - w, m + w);
+      g.moveTo(m + w, m - w); g.lineTo(m + 2 * w, m); g.lineTo(m + w, m + w);
+      g.moveTo(m + w * 0.4, m - w * 1.2); g.lineTo(m - w * 0.4, m + w * 1.2);
+      g.stroke();
+    });
+  }
+
   function ringIcon(type) {
     return canvasIcon(`r|${type}`, 40, (g, s) => {
       g.beginPath(); g.arc(s / 2, s / 2, s / 2 - 2, 0, Math.PI * 2);
@@ -375,6 +410,21 @@
   const eventDS = new Cesium.CustomDataSource("events");
   const groupDS = new Cesium.CustomDataSource("groups");
   const stateDS = new Cesium.CustomDataSource("state-forces");
+  const cyberDS = new Cesium.CustomDataSource("cyber");
+
+  CYBER.forEach((rec, i) => {
+    rec.id = `cyber-${i}`;
+    const color = Cesium.Color.fromCssColorString((CYBER_KINDS[rec.kind] || CYBER_KINDS.intrusion).color);
+    const e = cyberDS.entities.add({
+      id: rec.id,
+      name: rec.title,
+      position: Cesium.Cartesian3.fromDegrees(rec.lon, rec.lat),
+      billboard: { ...icon(cyberIcon(rec.kind)), verticalOrigin: Cesium.VerticalOrigin.CENTER },
+      label: { ...labelStyle(rec.title, 6.0e5, color.brighten(0.2, new Cesium.Color())),
+        verticalOrigin: Cesium.VerticalOrigin.TOP, pixelOffset: new Cesium.Cartesian2(0, 14) },
+    });
+    e.ff = { kind: "cyber", rec };
+  });
 
   STATE_FORCES.forEach((rec, i) => {
     rec.id = `state-${i}`;
@@ -457,6 +507,7 @@
   viewer.dataSources.add(navalDS);
   viewer.dataSources.add(groupDS);
   viewer.dataSources.add(stateDS);
+  viewer.dataSources.add(cyberDS);
   viewer.dataSources.add(eventDS);
   viewer.dataSources.add(airDS);
 
@@ -551,6 +602,8 @@
     showEvents: true,
     showGroups: true,
     showState: true,
+    showCyber: true,
+    cyberKinds: new Set(Object.keys(CYBER_KINDS)),
     states: new Set(STATE_FORCES.map((r) => r.c)),
     groups: new Set(GROUPS.map((g) => g.g)),
     eventDays: 0, // 0 = all
@@ -559,7 +612,8 @@
 
   function matches(rec, q) {
     if (!q) return true;
-    const hay = [rec.n, rec.b, rec.cc, rec.d, rec.area, rec.status, CATEGORY_LABELS[rec.c], rec.conflict,
+    const hay = [rec.n, rec.title, rec.sector, rec.actor, rec.kind && CYBER_KINDS[rec.kind] && CYBER_KINDS[rec.kind].label,
+      rec.b, rec.cc, rec.d, rec.area, rec.status, CATEGORY_LABELS[rec.c], rec.conflict,
       rec.type && EVENT_TYPES[rec.type].label, rec.date,
       rec.g, rec.g && GROUP_INFO[rec.g] && GROUP_INFO[rec.g].full, rec.status,
       rec.c, rec.cat && STATE_CATS[rec.cat] && STATE_CATS[rec.cat].label]
@@ -658,6 +712,23 @@
         el("div", {}, rec.n, el("div", { class: "meta" }, `${rec.c} · ${rec.cc}`))));
     }
     $("count-state").textContent = `${shownState}/${STATE_FORCES.length}`;
+
+    const cyberList = $("cyber-list");
+    cyberList.replaceChildren();
+    const visibleCyber = [];
+    for (const rec of CYBER) {
+      const show = state.showCyber && state.cyberKinds.has(rec.kind) && matches(rec, q);
+      cyberDS.entities.getById(rec.id).show = show;
+      if (show) visibleCyber.push(rec);
+    }
+    visibleCyber.sort((a, b) => b.date.localeCompare(a.date));
+    for (const rec of visibleCyber) {
+      cyberList.append(el("li", { onclick: () => focusRecord("cyber", rec) },
+        el("img", { src: cyberIcon(rec.kind, 14), width: 14, height: 14, alt: "" }),
+        el("div", {}, rec.title, el("div", { class: "meta" }, `${fmtDate(rec.date)} · ${rec.sector}`)),
+        el("span", { class: `conf attr-${rec.attr}`, title: CYBER_ATTR[rec.attr] || "" }, rec.attr === "not-cyber" ? "not cyber" : rec.attr)));
+    }
+    $("count-cyber").textContent = `${visibleCyber.length}/${CYBER.length}`;
   }
 
   function fmtDate(iso) {
@@ -725,6 +796,33 @@
       stateWrap.append(el("label", { class: "row" }, cb, sw, country, el("span", { class: "count" }, String(stateCounts[country]))));
     }
     $("layer-state").addEventListener("change", (e) => { state.showState = e.target.checked; applyFilters(); });
+
+    for (const [kind, k] of Object.entries(CYBER_KINDS)) {
+      legend.append(el("div", { class: "row" }, el("img", { src: cyberIcon(kind, 14), width: 14, height: 14, alt: "" }), `Cyber: ${k.label.toLowerCase()}`));
+    }
+    const cyberWrap = $("cyber-filters");
+    const cyberCounts = {};
+    for (const r of CYBER) cyberCounts[r.kind] = (cyberCounts[r.kind] || 0) + 1;
+    for (const [kind, k] of Object.entries(CYBER_KINDS)) {
+      if (!cyberCounts[kind]) continue;
+      const cb = el("input", { type: "checkbox", checked: "" });
+      cb.addEventListener("change", () => {
+        cb.checked ? state.cyberKinds.add(kind) : state.cyberKinds.delete(kind);
+        applyFilters();
+      });
+      cyberWrap.append(el("label", { class: "row" }, cb, el("img", { src: cyberIcon(kind, 14), width: 14, height: 14, alt: "" }), k.label,
+        el("span", { class: "count" }, String(cyberCounts[kind]))));
+    }
+    const status = window.FF_CYBER_STATUS;
+    if (status) {
+      const box = $("cyber-status");
+      box.append(el("div", { class: "cyber-headline" }, status.headline));
+      for (const p of status.points || []) {
+        box.append(el("p", {}, p.text, " ", ...(p.src || []).map((s) => el("a", { href: s.url, target: "_blank", rel: "noopener" }, `${s.label} ↗`))));
+      }
+    }
+    $("layer-cyber").addEventListener("change", (e) => { state.showCyber = e.target.checked; applyFilters(); });
+    $("cyber-asof").textContent = window.FF_CYBER_AS_OF ? `as of ${window.FF_CYBER_AS_OF}` : "";
     $("state-asof").textContent = window.FF_STATE_FORCES_AS_OF ? `as of ${window.FF_STATE_FORCES_AS_OF}` : "";
     $("layer-groups").addEventListener("change", (e) => { state.showGroups = e.target.checked; applyFilters(); });
     $("groups-asof").textContent = window.FF_GROUPS_AS_OF ? `as of ${window.FF_GROUPS_AS_OF}` : "";
@@ -765,6 +863,7 @@
     $("sources").append(el("li", {}, "Conflict events: linked news reports (see each event)"));
     $("sources").append(el("li", {}, "Armed-group areas: linked public reporting (see each area)"));
     $("sources").append(el("li", {}, "Foreign military sites: Wikipedia, think tanks and news (see each site)"));
+    $("sources").append(el("li", {}, "Cyber incidents: linked news reports and official statements (see each incident)"));
     $("sources").append(el("li", {}, "Installations: DoD Base Structure Report, service websites, Wikipedia"));
     $("sources").append(el("li", {}, "Photos: ", el("a", { href: "https://en.wikipedia.org", target: "_blank", rel: "noopener" }, "Wikipedia"),
       " (bases, ships) / ", el("a", { href: "https://www.planespotters.net", target: "_blank", rel: "noopener" }, "Planespotters.net"), " (aircraft)"));
@@ -985,6 +1084,11 @@
       sub = `${info.full || rec.g} · ${rec.cc}`;
       rows.push(["Status", (GROUP_STATUS[rec.status] || {}).label || rec.status], ["Designation", info.fto],
         ["Area", `${fmtCoord(rec.lat, rec.lon)} (approx.), ring ±${rec.r} km`], ["As of", window.FF_GROUPS_AS_OF], ["Notes", rec.d]);
+    } else if (kind === "cyber") {
+      title = rec.title;
+      sub = `${(CYBER_KINDS[rec.kind] || {}).label || rec.kind} · ${rec.sector}`;
+      rows.push(["Date", fmtDate(rec.date)], ["Attributed to", rec.actor], ["Attribution", CYBER_ATTR[rec.attr] || rec.attr],
+        ["Location", rec.cc], ["Summary", rec.d]);
     } else if (kind === "event") {
       title = rec.title;
       sub = `${EVENT_TYPES[rec.type].label} · ${rec.conflict}`;
@@ -994,6 +1098,15 @@
     }
     const dl = el("dl");
     for (const [k, v] of rows) dl.append(el("dt", {}, k), el("dd", {}, v == null ? "—" : String(v)));
+    if (kind === "cyber") {
+      const links = el("dd", { class: "sources" });
+      for (const s of rec.src || []) links.append(el("a", { href: s.url, target: "_blank", rel: "noopener" }, `${s.label} ↗`));
+      dl.append(el("dt", {}, "Sources"), links);
+      body.replaceChildren(el("h3", {}, title), el("div", { class: "meta" }, sub), dl,
+        el("p", { class: "disclaimer" }, "Cyber attribution is often disputed and can change as investigations continue. Map points show the affected organisation's location, or a symbolic point when there is no single place."));
+      $("details").hidden = false;
+      return;
+    }
     if (kind === "state") {
       const links = el("dd", { class: "sources" });
       for (const s of rec.src || []) links.append(el("a", { href: s.url, target: "_blank", rel: "noopener" }, `${s.label} ↗`));
@@ -1071,9 +1184,9 @@
   }
 
   function focusRecord(kind, rec) {
-    const ds = { base: baseDS, naval: navalDS, event: eventDS, group: groupDS, state: stateDS }[kind];
+    const ds = { base: baseDS, naval: navalDS, event: eventDS, group: groupDS, state: stateDS, cyber: cyberDS }[kind];
     viewer.selectedEntity = ds.entities.getById(rec.id);
-    const height = kind === "base" || kind === "state" ? 25000 : kind === "event" ? 700000
+    const height = kind === "base" || kind === "state" ? 25000 : kind === "event" ? 700000 : kind === "cyber" ? 1500000
       : kind === "group" ? Math.max(60000, rec.r * 1000 * 6) : CONF_RADIUS[rec.conf] * 6 + 200000;
     viewer.camera.flyTo({ destination: Cesium.Cartesian3.fromDegrees(rec.lon, rec.lat, height), duration: 2 });
     showDetails(kind, rec);
@@ -1112,7 +1225,7 @@
       else if (picked.id && picked.id.ff) {
         const { kind, rec } = picked.id.ff;
         text = kind === "aircraft" ? `${rec.flight || rec.hex.toUpperCase()} · ${rec.t || "unknown type"}`
-          : kind === "event" ? `${rec.title} · ${fmtDate(rec.date)}`
+          : kind === "event" || kind === "cyber" ? `${rec.title} · ${fmtDate(rec.date)}`
           : kind === "group" ? `${rec.n} · ${rec.g}`
           : kind === "state" ? `${rec.n} · ${rec.c}` : rec.n;
       }
