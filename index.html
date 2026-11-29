@@ -56,6 +56,7 @@
       <label class="row"><input type="checkbox" id="layer-events" checked> Recent conflict events <span class="count" id="count-events"></span></label>
       <label class="row"><input type="checkbox" id="layer-groups" checked> Armed groups (US-designated) <span class="count" id="count-groups"></span></label>
       <label class="row"><input type="checkbox" id="layer-state" checked> State militaries (RU, CN, NK, IR) <span class="count" id="count-state"></span></label>
+      <label class="row"><input type="checkbox" id="layer-cyber" checked> Cyber incidents <span class="count" id="count-cyber"></span></label>
       <label class="row"><input type="checkbox" id="layer-air"> Live military aircraft (ADS-B) <span class="count" id="count-air"></span></label>
       <label class="row"><input type="checkbox" id="layer-cluster" checked> Cluster nearby markers</label>
       <label class="row">Basemap
@@ -103,6 +104,14 @@
       <p class="disclaimer">Major publicly documented facilities of Russia, China, North Korea and Iran: fleet headquarters, main naval and air bases, overseas bases and well-known nuclear and missile sites.</p>
       <div id="state-filters"></div>
       <ul id="state-list" class="list"></ul>
+    </section>
+
+    <section id="cyber">
+      <h2>Cybersecurity <span class="asof" id="cyber-asof"></span></h2>
+      <div id="cyber-status" class="cyber-status"></div>
+      <p class="disclaimer">Notable cyberattacks, intrusions and major outages affecting the US and the conflicts on the map. Attribution is often disputed; each incident says who blamed whom and how firmly.</p>
+      <div id="cyber-filters"></div>
+      <ul id="cyber-list" class="list"></ul>
     </section>
 
     <section>
@@ -187,6 +196,7 @@
   <script src="data/conflicts.js"></script>
   <script src="data/groups.js"></script>
   <script src="data/state_forces.js"></script>
+  <script src="data/cyber.js"></script>
   <script src="js/app.js"></script>
   <script src="js/strikes.js"></script>
 </body>

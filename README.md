@@ -23,6 +23,11 @@ Built with [CesiumJS](https://cesium.com/platform/cesiumjs/). It has no build st
 - **Photos** in the details panel when you click an asset. Bases and ships use the lead image of
   the matching Wikipedia article. Live aircraft use a photo of that exact airframe (looked up by its
   transponder ID) from Planespotters.net. Each photo is credited and links to its source.
+- **Cybersecurity:** notable cyberattacks, intrusions and major outages affecting the US and the
+  conflicts on the map, each with its kind (sabotage, intrusion, ransomware, disruption, outage that
+  turned out not to be an attack, official warning), who it is attributed to and how firmly
+  (government attribution, suspected, claimed, unknown, or ruled out), and source links. A short
+  situation note at the top of the section puts the week's headlines in context.
 - **Strike data:** a permanent archive of every strike and attack shown on the map, kept after
   events age out. Each row records who fired, the target, weapon, outcome, reported killed and
   injured, and the nearest major city with its distance. Open "Strike data" in the sidebar to build
@@ -50,6 +55,7 @@ To host it for free, enable GitHub Pages on this repo (Settings → Pages → de
 | `data/events.js` | Conflict events (`date`, `title`, `type`, `conflict`, `lat`/`lon`, `d` summary, `src` links, optional `from` launch area) and `FF_EVENTS_AS_OF` |
 | `data/conflicts.js` | Conflict overviews keyed by conflict name (`summary`, `facts` with sources, `reading` links, camera `view`, `asOf`) |
 | `data/naval.js` | Ship positions (`w` = Wikipedia article title for the photo), `FF_NAVAL_AS_OF` date, and source links |
+| `data/cyber.js` | Cyber incidents (`date`, `title`, `kind`, `sector`, `actor`, `attr`, `cc` location label, `lat`/`lon`, `d`, `src`), the `FF_CYBER_STATUS` situation note and `FF_CYBER_AS_OF`. Entries are kept for 60 days |
 | `data/strikes.csv` | Strike archive and the single source for the Strike data panel: `id`, `date`, `conflict`, `weapon`, `fired_by`, `target`, `outcome`, `killed`, `injured`, `lat`/`lon`, nearest city columns, `title`, `summary`, `source_url`. Rows are never deleted |
 | `data/cities.js` | Major cities (`n`, `cc`, `lat`/`lon`, `pop`), used only by `tools/strikes_csv.js` to fill in the nearest-city columns |
 
