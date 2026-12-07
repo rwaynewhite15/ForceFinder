@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "Weekly briefing: a downed F-16, tankers ablaze off the Emirates, and drones over Kyiv by day",
+    "summary": "November thirtieth to December seventh: an American F-16 is lost over the Strait of Hormuz to American fire, tankers are hit off Fujairah and Khor Fakkan, and the Revolutionary Guard claims more mine strikes; Russian daytime drone strikes kill eight in Kyiv and damage the German embassy, a missile hits a Kharkiv bus station and a dam is targeted at Kaniv; Houthi attacks hit Riyadh again; Israel kills Hamas's military chief; and the week's cyber news, from suspected Chinese breaches of the CIA and FBI to a shutdown at LG Energy Solution.",
+    "audio": "podcast/episodes/2026-12-07.mp3",
+    "script": "podcast/scripts/2026-12-07.json",
+    "duration": 594,
+    "bytes": 3567281,
+    "sources": [
+      {
+        "label": "CBS News: F-16 downing near Hormuz confirmed as friendly fire",
+        "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+      },
+      {
+        "label": "Argus: at least four tankers hit off UAE over weekend",
+        "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2913669-at-least-four-tankers-hit-off-uae-over-weekend-ukmto"
+      },
+      {
+        "label": "Al Arabiya: IRGC says three tankers hit mines",
+        "url": "https://english.alarabiya.net/News/middle-east/2026/12/04/iran-s-irgc-says-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz"
+      },
+      {
+        "label": "Times of Israel: Iran claims five tankers exploded",
+        "url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm/"
+      },
+      {
+        "label": "CENTCOM: US disables tanker attempting to violate blockade",
+        "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4669680/us-disables-commercial-tanker-attempting-to-violate-blockade-against-iran/"
+      },
+      {
+        "label": "CNBC: Senate Democrats move to curb Iran war funds",
+        "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+      },
+      {
+        "label": "AP via Local10: Russian attack kills 6, UK residence damaged",
+        "url": "https://www.local10.com/news/world/2026/12/01/russian-aerial-attack-on-kyiv-and-other-areas-of-ukraine-kills-6-wounds-dozens-others/"
+      },
+      {
+        "label": "Ukrinform: Kyiv death toll rises to eight",
+        "url": "https://www.ukrinform.net/rubric-ato/4191006-death-toll-in-kyiv-rises-to-eight-as-russian-strikes-hit-city-center-residential-buildings-energy-infrastructure.html"
+      },
+      {
+        "label": "CBC: strike on Kharkiv bus station kills 6",
+        "url": "https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459?cmp=rss"
+      },
+      {
+        "label": "The Moscow Times (Reuters): 12 killed, Kaniv dam targeted",
+        "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459"
+      },
+      {
+        "label": "Al Jazeera: Houthi drone strikes Riyadh tower",
+        "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+      },
+      {
+        "label": "NPR: Israeli strike kills Hamas military chief",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+      },
+      {
+        "label": "USNI News: US forces kill 2 in Caribbean boat strike",
+        "url": "https://news.usni.org/2026/12/07/u-s-forces-kill-2-instrike-on-alleged-drug-boat-in-caribbean"
+      },
+      {
+        "label": "Times of Israel (Reuters): China-linked hackers reportedly breached CIA, FBI",
+        "url": "https://www.timesofisrael.com/china-linked-hackers-reportedly-use-ai-to-breach-us-agencies-including-cia-and-fbi/"
+      },
+      {
+        "label": "US News (AP): LG Energy Solution shuts down global production",
+        "url": "https://www.usnews.com/news/business/articles/2026-12-06/south-korean-battery-maker-lg-energy-solution-shuts-down-global-production-following-a-cyberattack"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "title": "Weekly briefing: mines in Hormuz, deaths in Kuwait, and a laser first in Ukraine",
     "summary": "November twenty-third to thirtieth: Iran's Revolutionary Guard claims three more tankers hit mines while the US destroys a mine-laying sea drone; a drone attack in Kuwait kills two Italian technicians and Iran denies it; Russia and Ukraine trade record drone nights and Ukraine claims its first laser kill of a jet drone; the Houthi–Saudi exchange reaches Ras Tanura, Jazan and Riyadh; the George Washington reaches the South China Sea; and the week's cyber news, from the Air Force cloud breach to Britain's benefits portals.",
@@ -870,7 +941,7 @@
     "date": "2026-11-05",
     "title": "A White House meeting, a tanker off Qatar, and drones over Ryazan",
     "summary": "Melania Trump hosts Russian and Ukrainian envoys as talks open in Brussels and the Komyshuvakha toll rises to forty, mediators push a blockade-for-Hormuz framework after a tanker is hit north of Qatar, Ukraine hits Ryazan and an Ozon warehouse, and the Theodore Roosevelt heads west.",
-    "audio": "podcast/episodes/2026-11-05.mp3",
+    "audio": null,
     "script": "podcast/scripts/2026-11-05.json",
     "duration": 355,
     "bytes": 2132438,
