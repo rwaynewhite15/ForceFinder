@@ -8,8 +8,11 @@
 //             low    = not covered by recent reporting; shown at homeport/yard
 // The uncertainty ring drawn on the globe scales with confidence.
 // w = Wikipedia article title, used to fetch the ship's photo.
-window.FF_NAVAL_AS_OF = "2026-11-30";
+window.FF_NAVAL_AS_OF = "2026-12-07";
 window.FF_NAVAL_SOURCES = [
+  { label: "Anadolu: Fresh US amphibious group arrives in CENTCOM region (Dec. 6, 2026)", url: "https://www.aa.com.tr/en/americas/fresh-us-amphibious-group-arrives-in-centcom-region-amid-iran-war/4149719" },
+  { label: "Stars and Stripes: Conflict intensifies around Strait of Hormuz (Dec. 7, 2026)", url: "https://www.stripes.com/theaters/middle_east/2026-12-07/shutdown-funding-iran-hormuz-attacks-ships-f-16-23689659.html" },
+  { label: "TWZ: USS George Washington heading home after combat deployment to the Middle East", url: "https://www.twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east" },
   { label: "USNI News Fleet & Marine Tracker (Nov. 30, 2026)", url: "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026" },
   { label: "USNI News: George Washington Carrier Strike Group now in the South China Sea (Nov. 30, 2026)", url: "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea" },
   { label: "USNI News: Amphibs USS Makin Island, USS John P. Murtha depart Singapore (Nov. 24, 2026)", url: "https://news.usni.org/2026/11/24/amphibs-uss-makin-island-uss-john-p-murtha-depart-singapore" },
@@ -48,11 +51,11 @@ window.FF_NAVAL = [
   { n: "USS Carl Vinson (CVN-70)", w: "USS Carl Vinson", t: "carrier", lat: 32.699, lon: -117.215, conf: "low", status: "Not in recent reporting", area: "Homeport: NAS North Island, San Diego",
     d: "Shown at homeport; no current location found in recent public reporting." },
   { n: "USS Theodore Roosevelt (CVN-71)", w: "USS Theodore Roosevelt (CVN-71)", t: "carrier", lat: 17.5, lon: 64.5, conf: "medium", status: "Deployed — Middle East operations", area: "Arabian Sea",
-    d: "Entered Central Command's area on Nov. 15 with Carrier Air Wing 11 and escorts USS Chosin, USS Paul Hamilton and USS Decatur. USNI News reported on Nov. 30 that the Roosevelt and George H.W. Bush strike groups are the two carrier groups remaining in the Middle East; exact position not published, so a representative Arabian Sea point is shown." },
+    d: "One of the two carrier strike groups in the Middle East since the George Washington left; Stars and Stripes cited the USNI fleet tracker on Dec. 7 as showing more than 20 Navy combat vessels in the region. Exact position not published; representative Arabian Sea point shown." },
   { n: "USS Abraham Lincoln (CVN-72)", w: "USS Abraham Lincoln (CVN-72)", t: "carrier", lat: 32.699, lon: -117.215, conf: "high", status: "In port — post-deployment", area: "San Diego, CA",
     d: "Returned Oct. 8 from a 321-day deployment. Expected homeport shift to Bremerton, WA, for overhaul." },
-  { n: "USS George Washington (CVN-73)", w: "USS George Washington (CVN-73)", t: "carrier", lat: 12.0, lon: 113.0, conf: "medium", status: "Deployed — returning to Western Pacific", area: "South China Sea",
-    d: "USNI News reported on Nov. 30 that the forward-deployed (Yokosuka) carrier and destroyers USS John Finn, USS Milius and USS Higgins were in the South China Sea, a Navy official confirmed, after transiting the Singapore Strait eastbound on Nov. 29 following three months in the Middle East." },
+  { n: "USS George Washington (CVN-73)", w: "USS George Washington (CVN-73)", t: "carrier", lat: 12.0, lon: 113.0, conf: "low", status: "Returning to Western Pacific", area: "Last reported: South China Sea",
+    d: "USNI News reported on Nov. 30 that the forward-deployed (Yokosuka) carrier and three destroyers were in the South China Sea after passing the Singapore Strait on Nov. 29. TWZ says it is heading home and Bloomberg reported it may return to Yokosuka, but no newer position was found this week, so the last reported position is kept." },
   { n: "USS John C. Stennis (CVN-74)", w: "USS John C. Stennis", t: "carrier", lat: 36.985, lon: -76.443, conf: "medium", status: "Refueling and complex overhaul", area: "Newport News Shipbuilding, VA",
     d: "Mid-life refueling and complex overhaul (RCOH)." },
   { n: "USS Harry S. Truman (CVN-75)", w: "USS Harry S. Truman", t: "carrier", lat: 36.990, lon: -76.450, conf: "high", status: "Refueling and complex overhaul", area: "Newport News Shipbuilding, VA",
@@ -60,13 +63,13 @@ window.FF_NAVAL = [
   { n: "USS Ronald Reagan (CVN-76)", w: "USS Ronald Reagan", t: "carrier", lat: 32.705, lon: -117.205, conf: "medium", status: "Carrier qualifications / in port", area: "San Diego, CA",
     d: "Completed Fleet Replacement Squadron carrier qualifications off Southern California; moored at NAS North Island Oct. 27." },
   { n: "USS George H.W. Bush (CVN-77)", w: "USS George H.W. Bush", t: "carrier", lat: 22.5, lon: 60.8, conf: "medium", status: "Deployed — Middle East operations", area: "Arabian Sea / Gulf of Oman",
-    d: "In the region since April; USNI News reported on Nov. 30 that it and the Theodore Roosevelt are the two carrier strike groups remaining in the Middle East. Exact position not published; representative point shown." },
+    d: "In the region since April, now more than eight months deployed; with the Theodore Roosevelt, one of the two carrier strike groups in the Middle East. Exact position not published; representative point shown." },
   { n: "USS Gerald R. Ford (CVN-78)", w: "USS Gerald R. Ford", t: "carrier", lat: 36.815, lon: -76.295, conf: "high", status: "Planned incremental availability", area: "Norfolk Naval Shipyard, Portsmouth, VA",
     d: "In a planned maintenance period at Norfolk Naval Shipyard since July, after a 326-day deployment that ended in May." },
 
   // ---------------- Amphibious assault ships ----------------
   { n: "USS Tripoli (LHA-7)", w: "USS Tripoli (LHA-7)", t: "amphib", lat: 33.160, lon: 129.716, conf: "medium", status: "Forward-deployed — in port", area: "Sasebo, Japan",
     d: "Forward-deployed amphibious assault ship; reported in port in Sasebo (Oct. 5 tracker)." },
-  { n: "USS Makin Island (LHD-8) ARG / 13th MEU", w: "USS Makin Island", t: "amphib", lat: 7.0, lon: 88.0, conf: "low", status: "Deployed — transiting to Middle East", area: "Indian Ocean (est.)",
-    d: "USNI News reported that Makin Island and USS John P. Murtha left Sembawang, Singapore, on Nov. 24 and headed northbound through the Malacca Strait toward the Indian Ocean with the oiler USNS Rappahannock; they are expected to relieve the Boxer Amphibious Ready Group in the Middle East. USS Anchorage remained at Yokosuka. No position has been reported since; the point is an estimate." },
+  { n: "USS Makin Island (LHD-8) ARG / 13th MEU", w: "USS Makin Island", t: "amphib", lat: 15.0, lon: 62.0, conf: "low", status: "Deployed — Middle East operations", area: "CENTCOM area (est., Arabian Sea)",
+    d: "Central Command said on Dec. 6 that the Makin Island Amphibious Ready Group and 13th MEU arrived in its area as part of a scheduled deployment; Anadolu reported the group includes USS Anchorage and USS John P. Murtha. It is expected to relieve the Boxer group, which has been deployed since March. No exact position was published; the point is an estimate." },
 ];
