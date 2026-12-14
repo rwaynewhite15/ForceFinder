@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-14",
+  "title": "Weekly briefing: a new Israeli prime minister, dueling mine claims in Hormuz, and a Microsoft flaw under mass attack",
+  "summary": "December seventh to fourteenth: Gadi Eisenkot replaces Benjamin Netanyahu; an LNG carrier burns in the Strait of Hormuz while Iran claims five mine strikes that Central Command calls false; Iran says a US strike hit Hengam Island and targets a US drone centre in Kuwait; Putin vows to take all of Zaporizhzhia as Russia and Ukraine trade strikes; the USS George Washington is home in Japan; and a critical Microsoft server flaw is exploited worldwide.",
+  "segments": [
+    {
+      "speaker": "Avery",
+      "text": "Welcome to the ForceFinder Briefing. I'm Avery."
+    },
+    {
+      "speaker": "Cole",
+      "text": "And I'm Cole. As always, this show is generated automatically from the open-source reporting behind the ForceFinder map. Every story has source links on the globe, so treat us as a guide, not the final word. Today we're covering the past week, December seventh to the fourteenth."
+    },
+    {
+      "speaker": "Avery",
+      "text": "Let's start with a political change that could matter for several of the conflicts we follow. Israel has a new prime minister."
+    },
+    {
+      "speaker": "Cole",
+      "text": "Yes. On Thursday, December tenth, Gadi Eisenkot, a former chief of staff of the Israeli military, won a confidence vote in the Knesset, fifty-eight to fifty, and was sworn in. That ends Benjamin Netanyahu's time in office. Eisenkot leads a minority coalition, and US officials say President Trump will host him in Florida for talks."
+    },
+    {
+      "speaker": "Avery",
+      "text": "And yet the strikes in Gaza didn't stop."
+    },
+    {
+      "speaker": "Cole",
+      "text": "No. On Friday, Gaza's civil defence said Israeli strikes killed at least ten people, including drone strikes on tents in several areas. Another outlet put the toll at eight. Israel said it killed an Islamic Jihad commander. On Sunday, strikes killed seven more, including a seven-year-old girl. And in Lebanon, Anadolu reported renewed Israeli strikes and a large demolition operation in the Marjayoun district, just two days after US-hosted military talks resumed."
+    },
+    {
+      "speaker": "Avery",
+      "text": "Let's go to the Strait of Hormuz, where this week was a battle of claims."
+    },
+    {
+      "speaker": "Cole",
+      "text": "It really was. On Sunday, Iran's Revolutionary Guard said five tankers hit mines and caught fire in a single day. Central Command said flatly that the claim was false, and that the main shipping routes are clear of mines. Neither account has been independently confirmed."
+    },
+    {
+      "speaker": "Avery",
+      "text": "But there were confirmed attacks earlier in the week."
+    },
+    {
+      "speaker": "Cole",
+      "text": "On Monday, December seventh, the British maritime agency UKMTO said a liquefied natural gas carrier leaving the strait caught fire after being hit by an unknown projectile about nine nautical miles northeast of Khasab, in Oman. The crew were safe. Earlier that day, a supertanker identified as the Tonga Prosperity was hit by what a security firm said was a drone. No one claimed either attack."
+    },
+    {
+      "speaker": "Avery",
+      "text": "And then things moved onto land."
+    },
+    {
+      "speaker": "Cole",
+      "text": "On Sunday night, the Revolutionary Guard said an American aircraft violated the airspace of Hengam Island, south of Qeshm, and tried to strike a communications tower, but failed. There's been no US comment on that. Then on Monday the Guard said it fired missiles and drones at what it called a US drone communications centre at Ali Al Salem air base in Kuwait, as retaliation. Kuwait said its air defences engaged drone threats and called it a dangerous escalation. Damage hasn't been confirmed."
+    },
+    {
+      "speaker": "Avery",
+      "text": "Iran's army also claimed another drone."
+    },
+    {
+      "speaker": "Cole",
+      "text": "It said it shot down an American MQ-9 Reaper over the eastern part of the strait. Again, no US confirmation. Meanwhile in Washington, Vice President JD Vance said the US is not looking at major combat operations against Iran."
+    },
+    {
+      "speaker": "Avery",
+      "text": "Let's turn to Ukraine. Putin held his big annual press conference."
+    },
+    {
+      "speaker": "Cole",
+      "text": "On Thursday. He set no timeline for ending the war. He repeated that Russia wants all of Zaporizhzhia region, and said the next diplomatic step is up to Washington. The Institute for the Study of War said his claims about territorial gains were exaggerated. It also called Russian claims of being within two kilometres of Zaporizhzhia city fictitious, and said Ukrainian defences around Orikhiv are holding. On Sunday it reported Ukrainian gains in Kostiantynivka."
+    },
+    {
+      "speaker": "Avery",
+      "text": "And the strikes continued on both sides."
+    },
+    {
+      "speaker": "Cole",
+      "text": "Overnight into Friday, Ukrainian authorities said Russia fired twenty-eight missiles and more than a hundred and fifty drones at Kyiv and twelve regions, killing five people and injuring eleven, including three children. They said missiles targeted a bridge in Kyiv twice. The same night, Ukrainian drones started a fire near the Baltic oil port of Ust-Luga. S&P Global reported that Ukraine's security service confirmed the attack. A chemical plant in Veliky Novgorod also caught fire. And earlier in the week, a drone attack set an oil depot in Dinskaya, in Krasnodar region, on fire and injured six people."
+    },
+    {
+      "speaker": "Avery",
+      "text": "There's a correction to last week's numbers too."
+    },
+    {
+      "speaker": "Cole",
+      "text": "Right. For the daytime drone attack on Kyiv on December second, Ukrainian authorities now say ten people were killed and more than fifty injured. We'd reported the earlier figure of eight. The strike archive has been updated."
+    },
+    {
+      "speaker": "Avery",
+      "text": "Let's do Yemen and Saudi Arabia."
+    },
+    {
+      "speaker": "Cole",
+      "text": "A story from earlier in the month became clearer. On December third, Syria's navy commander and three other Syrian officers were killed at a Saudi military base. The Saudi and Syrian defence ministries called it a training accident. But Houthi officials, and three unnamed officials speaking to AP, said it was a Houthi ballistic missile strike."
+    },
+    {
+      "speaker": "Avery",
+      "text": "And this weekend?"
+    },
+    {
+      "speaker": "Cole",
+      "text": "On Sunday, Houthi officials said Saudi airstrikes in Saada and Hodeidah killed nine people, six of them children. Saudi Arabia didn't directly confirm those strikes. And Saudi air defences intercepted another Houthi drone aimed at Riyadh."
+    },
+    {
+      "speaker": "Avery",
+      "text": "Sudan."
+    },
+    {
+      "speaker": "Cole",
+      "text": "A rights group said a drone attributed to the Sudanese army killed eight civilians in En Nahud, in West Kordofan, on December tenth. And local officials now say two drone strikes on December fourth killed at least thirty-five civilians in the same state. They blamed the army, which denies it. Those tolls haven't been independently verified."
+    },
+    {
+      "speaker": "Avery",
+      "text": "The American boat-strike campaign moved to the Pacific this week."
+    },
+    {
+      "speaker": "Cole",
+      "text": "Southern Command said it hit what it called a narco sub along trafficking routes in the Eastern Pacific on Friday, killing two. CBS puts the campaign's toll at at least two hundred and fifty. Rights groups have called the strikes mass murder. We've renamed that section of the map to cover both the Caribbean and the Pacific."
+    },
+    {
+      "speaker": "Avery",
+      "text": "Ships."
+    },
+    {
+      "speaker": "Cole",
+      "text": "The USS George Washington is home. It arrived in Yokosuka, Japan, on December twelfth after a two-hundred-and-four-day patrol that included about three months of combat operations against Iran. That leaves the Theodore Roosevelt and George H.W. Bush in the Middle East. CNBC also reported that the Navy has recorded fourteen suicides among crews deployed with aircraft carriers since the war began."
+    },
+    {
+      "speaker": "Avery",
+      "text": "And cyber. A big one this week."
+    },
+    {
+      "speaker": "Cole",
+      "text": "A critical flaw in Microsoft's web server software, nicknamed NemesIIS, was attacked within hours of being disclosed on December eighth. The security firm Huntress counted more than three thousand organisations affected by the twelfth, and the Cybersecurity and Infrastructure Security Agency ordered federal agencies to fix it. Ransomware groups have started using it too. Another firm, Infrawatch, said a Chinese-speaking actor planted backdoors on about eighty US government websites. That comes from company data, not an official incident report."
+    },
+    {
+      "speaker": "Avery",
+      "text": "And the FBI weighed in on artificial intelligence."
+    },
+    {
+      "speaker": "Cole",
+      "text": "On December fifth, the FBI warned that attackers are using autonomous AI frameworks, especially one called Artex, against government and critical infrastructure. Its warning didn't attribute any specific intrusions. Elsewhere, Munich Re, one of the world's biggest insurers, took its internet-facing systems offline after attacks on several group companies, and started a staged restart. A group calling itself The Cabal claimed a breach at DoorDash, and the breach-notification site Have I Been Pwned added about two hundred and seventy-four million email addresses. DoorDash says passwords and payment data weren't affected. And LG Energy Solution had restarted thirteen of its fifteen battery plants after last week's attack."
+    },
+    {
+      "speaker": "Avery",
+      "text": "What should we watch this week?"
+    },
+    {
+      "speaker": "Cole",
+      "text": "Three things. First, what Prime Minister Eisenkot does on Gaza and Lebanon, and his meeting with President Trump. Second, whether the tit-for-tat between Iran and the US widens, after the Hengam and Kuwait claims. And third, whether the NemesIIS attacks turn up in more government agencies."
+    },
+    {
+      "speaker": "Avery",
+      "text": "That's the briefing. Thanks for listening, and we'll see you next week."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Times of Israel: Eisenkot sworn in as prime minister",
+      "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    },
+    {
+      "label": "Anadolu: Iran says 5 vessels hit mines, US disputes",
+      "url": "https://www.aa.com.tr/en/middle-east/iran-says-5-vessels-hit-mines-in-hormuz-in-single-day-us-disputes-claim/4157551"
+    },
+    {
+      "label": "gCaptain: LNG tanker ablaze after projectile strike",
+      "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/"
+    },
+    {
+      "label": "ABC News (AP): Iran claims drone attack on Ali Al Salem",
+      "url": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360"
+    },
+    {
+      "label": "The Hill: Iran claims drone attack on Kuwait air base",
+      "url": "https://thehill.com/policy/defense/6278516-iran-drone-strike-kuwait-base"
+    },
+    {
+      "label": "Euronews: Putin's Direct Line",
+      "url": "https://www.euronews.com/2026/12/10/a-direct-line-from-the-kremlin-but-putins-numbers-dont-add-up"
+    },
+    {
+      "label": "LB.ua: Russia attacks Ukraine with 28 missiles",
+      "url": "https://en.lb.ua/news/2026/12/11/53949_russia_attacks_ukraine_28.html"
+    },
+    {
+      "label": "Meduza: drones strike Ust-Luga again",
+      "url": "https://meduza.io/en/news/2026/12/11/ukrainian-drones-strike-russia-s-ust-luga-port-again-a-chemical-plant-in-veliky-novgorod-catches-fire"
+    },
+    {
+      "label": "Kyiv Independent: 10 killed in Kyiv daytime drone attack",
+      "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/"
+    },
+    {
+      "label": "Washington Post (AP): Syrian officers killed in Houthi attack",
+      "url": "https://www.washingtonpost.com/world/2026/12/03/saudi-arabia-syrians-killed-houthi/258c42ec-ef14-11f1-9a60-dca748881cec_story.html"
+    },
+    {
+      "label": "The National: Israeli strikes kill at least 10 in Gaza",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/"
+    },
+    {
+      "label": "Stars and Stripes: USS George Washington returns to Japan",
+      "url": "https://www.stripes.com/branches/navy/2026-12-12/uss-george-washington-returns-japan-23735667.html"
+    },
+    {
+      "label": "CBS News: US strikes narco sub in Eastern Pacific",
+      "url": "https://www.cbsnews.com/news/us-military-strikes-narco-sub-eastern-pacific-killing-2/"
+    },
+    {
+      "label": "SecurityWeek: US government servers hacked via NemesIIS",
+      "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+    },
+    {
+      "label": "The Hacker News: FBI warns of autonomous AI attacks",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    }
+  ]
+}
