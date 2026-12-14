@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Weekly briefing: a new Israeli prime minister, dueling mine claims in Hormuz, and a Microsoft flaw under mass attack",
+    "summary": "December seventh to fourteenth: Gadi Eisenkot replaces Benjamin Netanyahu; an LNG carrier burns in the Strait of Hormuz while Iran claims five mine strikes that Central Command calls false; Iran says a US strike hit Hengam Island and targets a US drone centre in Kuwait; Putin vows to take all of Zaporizhzhia as Russia and Ukraine trade strikes; the USS George Washington is home in Japan; and a critical Microsoft server flaw is exploited worldwide.",
+    "audio": "podcast/episodes/2026-12-14.mp3",
+    "script": "podcast/scripts/2026-12-14.json",
+    "duration": 537,
+    "bytes": 3221129,
+    "sources": [
+      {
+        "label": "Times of Israel: Eisenkot sworn in as prime minister",
+        "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+      },
+      {
+        "label": "Anadolu: Iran says 5 vessels hit mines, US disputes",
+        "url": "https://www.aa.com.tr/en/middle-east/iran-says-5-vessels-hit-mines-in-hormuz-in-single-day-us-disputes-claim/4157551"
+      },
+      {
+        "label": "gCaptain: LNG tanker ablaze after projectile strike",
+        "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/"
+      },
+      {
+        "label": "ABC News (AP): Iran claims drone attack on Ali Al Salem",
+        "url": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360"
+      },
+      {
+        "label": "The Hill: Iran claims drone attack on Kuwait air base",
+        "url": "https://thehill.com/policy/defense/6278516-iran-drone-strike-kuwait-base"
+      },
+      {
+        "label": "Euronews: Putin's Direct Line",
+        "url": "https://www.euronews.com/2026/12/10/a-direct-line-from-the-kremlin-but-putins-numbers-dont-add-up"
+      },
+      {
+        "label": "LB.ua: Russia attacks Ukraine with 28 missiles",
+        "url": "https://en.lb.ua/news/2026/12/11/53949_russia_attacks_ukraine_28.html"
+      },
+      {
+        "label": "Meduza: drones strike Ust-Luga again",
+        "url": "https://meduza.io/en/news/2026/12/11/ukrainian-drones-strike-russia-s-ust-luga-port-again-a-chemical-plant-in-veliky-novgorod-catches-fire"
+      },
+      {
+        "label": "Kyiv Independent: 10 killed in Kyiv daytime drone attack",
+        "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/"
+      },
+      {
+        "label": "Washington Post (AP): Syrian officers killed in Houthi attack",
+        "url": "https://www.washingtonpost.com/world/2026/12/03/saudi-arabia-syrians-killed-houthi/258c42ec-ef14-11f1-9a60-dca748881cec_story.html"
+      },
+      {
+        "label": "The National: Israeli strikes kill at least 10 in Gaza",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/"
+      },
+      {
+        "label": "Stars and Stripes: USS George Washington returns to Japan",
+        "url": "https://www.stripes.com/branches/navy/2026-12-12/uss-george-washington-returns-japan-23735667.html"
+      },
+      {
+        "label": "CBS News: US strikes narco sub in Eastern Pacific",
+        "url": "https://www.cbsnews.com/news/us-military-strikes-narco-sub-eastern-pacific-killing-2/"
+      },
+      {
+        "label": "SecurityWeek: US government servers hacked via NemesIIS",
+        "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+      },
+      {
+        "label": "The Hacker News: FBI warns of autonomous AI attacks",
+        "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "title": "Weekly briefing: a downed F-16, tankers ablaze off the Emirates, and drones over Kyiv by day",
     "summary": "November thirtieth to December seventh: an American F-16 is lost over the Strait of Hormuz to American fire, tankers are hit off Fujairah and Khor Fakkan, and the Revolutionary Guard claims more mine strikes; Russian daytime drone strikes kill eight in Kyiv and damage the German embassy, a missile hits a Kharkiv bus station and a dam is targeted at Kaniv; Houthi attacks hit Riyadh again; Israel kills Hamas's military chief; and the week's cyber news, from suspected Chinese breaches of the CIA and FBI to a shutdown at LG Energy Solution.",
@@ -886,7 +957,7 @@
     "date": "2026-11-06",
     "title": "Is a US–Iran deal getting closer? Plus a deadly tanker strike off Qatar",
     "summary": "Bloomberg reports the US and Iran edging toward a deal with Iran's nuclear programme back on the table, a seafarer killed on the tanker Velos Sapphire north of Qatar and another blast off Khasab, a reported strike on the Afipsky refinery, the latest front-line numbers, and a Houthi missile aimed at Medina.",
-    "audio": "podcast/episodes/2026-11-06.mp3",
+    "audio": null,
     "script": "podcast/scripts/2026-11-06.json",
     "duration": 315,
     "bytes": 1888942,
