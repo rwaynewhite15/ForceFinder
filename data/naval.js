@@ -8,8 +8,11 @@
 //             low    = not covered by recent reporting; shown at homeport/yard
 // The uncertainty ring drawn on the globe scales with confidence.
 // w = Wikipedia article title, used to fetch the ship's photo.
-window.FF_NAVAL_AS_OF = "2026-12-07";
+window.FF_NAVAL_AS_OF = "2026-12-14";
 window.FF_NAVAL_SOURCES = [
+  { label: "Stars and Stripes: USS George Washington returns to Japan after 204-day patrol (Dec. 12, 2026)", url: "https://www.stripes.com/branches/navy/2026-12-12/uss-george-washington-returns-japan-23735667.html" },
+  { label: "Navy Times: George Washington Carrier Strike Group returns from 7-month deployment (Dec. 14, 2026)", url: "https://www.navytimes.com/news/your-navy/2026/12/14/uss-george-washington-carrier-strike-group-returns-from-7-month-deployment/" },
+  { label: "CNBC: Navy reports suicides among carrier crews since the Iran war began (Dec. 8, 2026)", url: "https://cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html" },
   { label: "Anadolu: Fresh US amphibious group arrives in CENTCOM region (Dec. 6, 2026)", url: "https://www.aa.com.tr/en/americas/fresh-us-amphibious-group-arrives-in-centcom-region-amid-iran-war/4149719" },
   { label: "Stars and Stripes: Conflict intensifies around Strait of Hormuz (Dec. 7, 2026)", url: "https://www.stripes.com/theaters/middle_east/2026-12-07/shutdown-funding-iran-hormuz-attacks-ships-f-16-23689659.html" },
   { label: "TWZ: USS George Washington heading home after combat deployment to the Middle East", url: "https://www.twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east" },
@@ -54,8 +57,8 @@ window.FF_NAVAL = [
     d: "One of the two carrier strike groups in the Middle East since the George Washington left; Stars and Stripes cited the USNI fleet tracker on Dec. 7 as showing more than 20 Navy combat vessels in the region. Exact position not published; representative Arabian Sea point shown." },
   { n: "USS Abraham Lincoln (CVN-72)", w: "USS Abraham Lincoln (CVN-72)", t: "carrier", lat: 32.699, lon: -117.215, conf: "high", status: "In port — post-deployment", area: "San Diego, CA",
     d: "Returned Oct. 8 from a 321-day deployment. Expected homeport shift to Bremerton, WA, for overhaul." },
-  { n: "USS George Washington (CVN-73)", w: "USS George Washington (CVN-73)", t: "carrier", lat: 12.0, lon: 113.0, conf: "low", status: "Returning to Western Pacific", area: "Last reported: South China Sea",
-    d: "USNI News reported on Nov. 30 that the forward-deployed (Yokosuka) carrier and three destroyers were in the South China Sea after passing the Singapore Strait on Nov. 29. TWZ says it is heading home and Bloomberg reported it may return to Yokosuka, but no newer position was found this week, so the last reported position is kept." },
+  { n: "USS George Washington (CVN-73)", w: "USS George Washington (CVN-73)", t: "carrier", lat: 35.29, lon: 139.67, conf: "high", status: "In port — post-deployment", area: "Yokosuka, Japan",
+    d: "Returned to its forward-deployed homeport of Yokosuka on Dec. 12 after a 204-day patrol that included about three months of combat operations against Iran and enforcement of the blockade, escorted home by USS John Finn, USS Milius and USS Higgins. The Navy has not said when it will sail again." },
   { n: "USS John C. Stennis (CVN-74)", w: "USS John C. Stennis", t: "carrier", lat: 36.985, lon: -76.443, conf: "medium", status: "Refueling and complex overhaul", area: "Newport News Shipbuilding, VA",
     d: "Mid-life refueling and complex overhaul (RCOH)." },
   { n: "USS Harry S. Truman (CVN-75)", w: "USS Harry S. Truman", t: "carrier", lat: 36.990, lon: -76.450, conf: "high", status: "Refueling and complex overhaul", area: "Newport News Shipbuilding, VA",
@@ -63,7 +66,7 @@ window.FF_NAVAL = [
   { n: "USS Ronald Reagan (CVN-76)", w: "USS Ronald Reagan", t: "carrier", lat: 32.705, lon: -117.205, conf: "medium", status: "Carrier qualifications / in port", area: "San Diego, CA",
     d: "Completed Fleet Replacement Squadron carrier qualifications off Southern California; moored at NAS North Island Oct. 27." },
   { n: "USS George H.W. Bush (CVN-77)", w: "USS George H.W. Bush", t: "carrier", lat: 22.5, lon: 60.8, conf: "medium", status: "Deployed — Middle East operations", area: "Arabian Sea / Gulf of Oman",
-    d: "In the region since April, now more than eight months deployed; with the Theodore Roosevelt, one of the two carrier strike groups in the Middle East. Exact position not published; representative point shown." },
+    d: "Deployed to the Iran war on March 31 and, per CNBC on Dec. 8, still in the region alongside the Theodore Roosevelt. Exact position not published; representative point shown." },
   { n: "USS Gerald R. Ford (CVN-78)", w: "USS Gerald R. Ford", t: "carrier", lat: 36.815, lon: -76.295, conf: "high", status: "Planned incremental availability", area: "Norfolk Naval Shipyard, Portsmouth, VA",
     d: "In a planned maintenance period at Norfolk Naval Shipyard since July, after a 326-day deployment that ended in May." },
 
