@@ -10,6 +10,8 @@
 // w = Wikipedia article title, used to fetch the ship's photo.
 window.FF_NAVAL_AS_OF = "2026-12-14";
 window.FF_NAVAL_SOURCES = [
+  { label: "USNI News Fleet & Marine Tracker (Dec. 14, 2026)", url: "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026" },
+  { label: "TWZ: Carrier Tracker December 14, 2026", url: "https://www.twz.com/sea/navys-only-forward-deployed-carrier-uss-george-washington-returns-to-japan-after-combat-ops-against-iran" },
   { label: "Stars and Stripes: USS George Washington returns to Japan after 204-day patrol (Dec. 12, 2026)", url: "https://www.stripes.com/branches/navy/2026-12-12/uss-george-washington-returns-japan-23735667.html" },
   { label: "Navy Times: George Washington Carrier Strike Group returns from 7-month deployment (Dec. 14, 2026)", url: "https://www.navytimes.com/news/your-navy/2026/12/14/uss-george-washington-carrier-strike-group-returns-from-7-month-deployment/" },
   { label: "CNBC: Navy reports suicides among carrier crews since the Iran war began (Dec. 8, 2026)", url: "https://cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html" },
@@ -54,7 +56,7 @@ window.FF_NAVAL = [
   { n: "USS Carl Vinson (CVN-70)", w: "USS Carl Vinson", t: "carrier", lat: 32.699, lon: -117.215, conf: "low", status: "Not in recent reporting", area: "Homeport: NAS North Island, San Diego",
     d: "Shown at homeport; no current location found in recent public reporting." },
   { n: "USS Theodore Roosevelt (CVN-71)", w: "USS Theodore Roosevelt (CVN-71)", t: "carrier", lat: 17.5, lon: 64.5, conf: "medium", status: "Deployed — Middle East operations", area: "Arabian Sea",
-    d: "One of the two carrier strike groups in the Middle East since the George Washington left; Stars and Stripes cited the USNI fleet tracker on Dec. 7 as showing more than 20 Navy combat vessels in the region. Exact position not published; representative Arabian Sea point shown." },
+    d: "The Dec. 14 USNI fleet tracker and TWZ's carrier tracker place the Roosevelt underway in the Arabian Sea supporting operations against Iran, one of two carriers there after the George Washington went home. Representative Arabian Sea point shown." },
   { n: "USS Abraham Lincoln (CVN-72)", w: "USS Abraham Lincoln (CVN-72)", t: "carrier", lat: 32.699, lon: -117.215, conf: "high", status: "In port — post-deployment", area: "San Diego, CA",
     d: "Returned Oct. 8 from a 321-day deployment. Expected homeport shift to Bremerton, WA, for overhaul." },
   { n: "USS George Washington (CVN-73)", w: "USS George Washington (CVN-73)", t: "carrier", lat: 35.29, lon: 139.67, conf: "high", status: "In port — post-deployment", area: "Yokosuka, Japan",
@@ -65,8 +67,8 @@ window.FF_NAVAL = [
     d: "Reported to have entered the shipyard phase of its mid-life refueling and complex overhaul (RCOH) on Sept. 30; completion scheduled for 2031." },
   { n: "USS Ronald Reagan (CVN-76)", w: "USS Ronald Reagan", t: "carrier", lat: 32.705, lon: -117.205, conf: "medium", status: "Carrier qualifications / in port", area: "San Diego, CA",
     d: "Completed Fleet Replacement Squadron carrier qualifications off Southern California; moored at NAS North Island Oct. 27." },
-  { n: "USS George H.W. Bush (CVN-77)", w: "USS George H.W. Bush", t: "carrier", lat: 22.5, lon: 60.8, conf: "medium", status: "Deployed — Middle East operations", area: "Arabian Sea / Gulf of Oman",
-    d: "Deployed to the Iran war on March 31 and, per CNBC on Dec. 8, still in the region alongside the Theodore Roosevelt. Exact position not published; representative point shown." },
+  { n: "USS George H.W. Bush (CVN-77)", w: "USS George H.W. Bush", t: "carrier", lat: 20.5, lon: 62.0, conf: "medium", status: "Deployed — Middle East operations", area: "Arabian Sea",
+    d: "The Dec. 14 USNI fleet tracker places the Bush strike group in the Arabian Sea; deployed since late March, TWZ notes it has been out more than eight months and will need relief soon. Representative point shown." },
   { n: "USS Gerald R. Ford (CVN-78)", w: "USS Gerald R. Ford", t: "carrier", lat: 36.815, lon: -76.295, conf: "high", status: "Planned incremental availability", area: "Norfolk Naval Shipyard, Portsmouth, VA",
     d: "In a planned maintenance period at Norfolk Naval Shipyard since July, after a 326-day deployment that ended in May." },
 
@@ -74,5 +76,5 @@ window.FF_NAVAL = [
   { n: "USS Tripoli (LHA-7)", w: "USS Tripoli (LHA-7)", t: "amphib", lat: 33.160, lon: 129.716, conf: "medium", status: "Forward-deployed — in port", area: "Sasebo, Japan",
     d: "Forward-deployed amphibious assault ship; reported in port in Sasebo (Oct. 5 tracker)." },
   { n: "USS Makin Island (LHD-8) ARG / 13th MEU", w: "USS Makin Island", t: "amphib", lat: 15.0, lon: 62.0, conf: "low", status: "Deployed — Middle East operations", area: "CENTCOM area (est., Arabian Sea)",
-    d: "Central Command said on Dec. 6 that the Makin Island Amphibious Ready Group and 13th MEU arrived in its area as part of a scheduled deployment; Anadolu reported the group includes USS Anchorage and USS John P. Murtha. It is expected to relieve the Boxer group, which has been deployed since March. No exact position was published; the point is an estimate." },
+    d: "Arrived in Central Command's area on Dec. 6; TWZ reports it has relieved the Boxer Amphibious Ready Group, with the turnover likely around Dec. 3–4 based on Navy imagery, though the Navy did not announce it. Exact position not published; the point is an estimate." },
 ];

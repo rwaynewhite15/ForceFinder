@@ -15,30 +15,41 @@
 //        not-cyber  (investigators found no sign of a cyberattack)
 // Points mark the affected organisation's location; for attacks without one place (ships at sea,
 // many countries) the point is symbolic and `cc` says so. Entries are kept for 60 days.
-window.FF_CYBER_AS_OF = "2026-12-14";
+window.FF_CYBER_AS_OF = "2026-12-21";
 
 // Short situation note shown at the top of the Cyber section.
 window.FF_CYBER_STATUS = {
-  headline: "Mass exploitation of a Microsoft server flaw and AI-assisted intrusions; attribution still thin",
+  headline: "Fallout from the NemesIIS intrusions widens; police disrupt the Akira ransomware network",
   points: [
-    { text: "A critical Microsoft IIS flaw dubbed NemesIIS was exploited within hours of disclosure: Huntress counted more than 3,000 organisations hit by Dec. 12, CISA ordered federal fixes, and ransomware followed. Reports of about 80 backdoored US government servers come from security firms' telemetry, not an official incident report.",
-      src: [{ label: "SecurityWeek", url: "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/" },
-            { label: "Help Net Security", url: "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/" }] },
-    { text: "The FBI warned on Dec. 5 that attackers are using autonomous AI frameworks such as Artex against government and critical infrastructure. Its alert did not attribute the recent CIA and FBI intrusions that officials anonymously linked to China.",
-      src: [{ label: "The Hacker News", url: "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html" }] },
-    { text: "Large companies kept recovering from disruptive attacks: LG Energy Solution restarted most of its battery plants and Munich Re began a staged restart of its online systems. Neither has named an attacker.",
-      src: [{ label: "UPI", url: "https://www.upi.com/Top_News/World-News/2026/12/08/korea-LG-Energy-Solution-cyberattack-restarts-plants/8431796720828" },
-            { label: "Bloomberg", url: "https://www.bloomberg.com/news/articles/2026-12-07/munich-re-took-systems-offline-last-week-after-cyberattacks" }] },
+    { text: "Reuters reported that attacker data name NASA, the Energy Department and the Patent Office among about 80 government victims of the NemesIIS campaign; Kentucky and the Justice Department confirmed intrusions, but NASA has not, and no government has attributed the attacks.",
+      src: [{ label: "The Next Web (Reuters)", url: "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis" },
+            { label: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/" }] },
+    { text: "Europol and Eurojust said a 12-country operation seized or disrupted more than 300 Akira ransomware servers and domains and arrested a suspected hosting provider in Romania. They did not say the group was shut down.",
+      src: [{ label: "The Record", url: "https://therecord.media/akira-ransomware-takedown" },
+            { label: "Eurojust", url: "https://www.eurojust.europa.eu/news/targeted-action-against-akira-global-ransomware-threat" }] },
+    { text: "Claims that AI tools alone are behind the government breaches go beyond the evidence: researchers say the attackers' Chinese-language notes and use of the Artex framework are leads, not attribution.",
+      src: [{ label: "Dark Reading", url: "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks" }] },
   ],
 };
 
 window.FF_CYBER = [
+  { date: "2026-12-16", title: "Justice Department confirms hack of legacy emergency alert system", kind: "intrusion", sector: "Government",
+    actor: "Unknown", attr: "unknown", cc: "Washington, United States", lat: 38.89, lon: -77.03,
+    d: "The Justice Department confirmed that a legacy system used to send emergency notifications to its staff was hacked and taken offline, saying it was already being decommissioned and caused no significant disruption. Reports linked the intrusion to the NemesIIS campaign and said attacker logs showed access to staff phone numbers and messages; the department has not confirmed data theft or the entry point.",
+    src: [{ label: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/" }] },
+  { date: "2026-12-14", title: "Europol-led operation disrupts Akira ransomware infrastructure", kind: "warning", sector: "Law enforcement",
+    actor: "Akira ransomware group", attr: "official", cc: "The Hague, Netherlands (12 countries)", lat: 52.08, lon: 4.30,
+    d: "Europol and Eurojust announced (date shown) that authorities in 12 countries seized or disrupted more than 300 servers and domains used by Akira on Dec. 9, seized over €3 million and arrested a suspected bulletproof hosting provider in Romania. They said Akira hit more than 12,000 victims and caused over €355 million in losses, but did not say the group had been shut down.",
+    src: [{ label: "The Record", url: "https://therecord.media/akira-ransomware-takedown" },
+          { label: "CyberScoop", url: "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/" },
+          { label: "Eurojust", url: "https://www.eurojust.europa.eu/news/targeted-action-against-akira-global-ransomware-threat" }] },
   { date: "2026-12-08", title: "Microsoft IIS flaw 'NemesIIS' mass-exploited, including US government servers", kind: "intrusion", sector: "Government / multiple",
     actor: "Chinese-speaking actor (suspected, per Infrawatch); ransomware groups", attr: "suspected", cc: "United States and worldwide (symbolic point)", lat: 38.90, lon: -77.03,
-    d: "Exploitation of CVE-2026-142748 in Microsoft IIS/ASP.NET began Dec. 8, hours after disclosure; Huntress counted about 3,395 servers at 3,066 organisations hit by Dec. 12 and CISA added it to its exploited list on Dec. 9. Security firm Infrawatch said a Chinese-speaking actor likely using the Artex AI framework planted webshells on about 80 sites of 65 US government entities, which has not been confirmed by officials; Sophos and Huntress said ransomware followed.",
+    d: "Exploitation of CVE-2026-142748 in Microsoft IIS/ASP.NET began Dec. 8, hours after disclosure; Huntress counted about 3,395 servers at 3,066 organisations hit by Dec. 12 and CISA added it to its exploited list on Dec. 9. Security firm Infrawatch said a Chinese-speaking actor likely using the Artex AI framework planted webshells on about 80 sites of 65 US government entities, which has not been confirmed by officials; Sophos and Huntress said ransomware followed. Reuters reported on Dec. 14 that attacker data name NASA, the Energy Department and the Patent Office among about 80 victims; Kentucky confirmed an attempt on an energy management server, while NASA has not confirmed a compromise.",
     src: [{ label: "SecurityWeek", url: "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/" },
           { label: "Help Net Security", url: "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/" },
-          { label: "The Register", url: "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704" }] },
+          { label: "The Register", url: "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704" },
+          { label: "The Next Web (Reuters)", url: "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis" }] },
   { date: "2026-12-07", title: "Woolworths says customer data published online after hack", kind: "intrusion", sector: "Retail",
     actor: "Unknown", attr: "unknown", cc: "Sydney, Australia", lat: -33.73, lon: 150.95,
     d: "Woolworths said unauthorised parties breached a repository of Australian member and customer files holding about 14 million records, and that a sample of claimed customer data had appeared online; a forum seller claims 10.3 million records. It took the database offline, restricted its loyalty scheme and said no payment data or passwords were taken and no ransom demand had been received.",
