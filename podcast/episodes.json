@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Weekly briefing: holiday truces agreed, the Kerch Bridge hit again, and a 'new phase' in Hormuz",
+    "summary": "December fourteenth to twenty-first: Russia and Ukraine agree three forty-eight-hour holiday ceasefires as Ukraine strikes the Kerch Bridge and Russian refineries and Russia pounds Zaporizhzhia; Iran's Revolutionary Guard declares a new phase of control in Hormuz as more tankers burn; the Houthis threaten Saudi Red Sea ports; an army drone strike in Darfur reportedly kills one hundred and sixty fighters; and the government breaches tied to a Microsoft server flaw widen.",
+    "audio": "podcast/episodes/2026-12-21.mp3",
+    "script": "podcast/scripts/2026-12-21.json",
+    "duration": 489,
+    "bytes": 2934836,
+    "sources": [
+      {
+        "label": "The Journal: Ukraine and Russia agree to three ceasefires over Christmas",
+        "url": "https://www.thejournal.ie/ceasefire-russia-ukraine-christmas-period-7258768-Dec2026/"
+      },
+      {
+        "label": "Meduza: Zelensky calls for uninterrupted ceasefire",
+        "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+      },
+      {
+        "label": "Ukrinform: strikes on Kerch Bridge railway section",
+        "url": "https://www.ukrinform.net/rubric-ato/4197310-20-defense-forces-strike-railway-section-of-kerch-bridge-disrupt-rail-traffic-general-staff.html"
+      },
+      {
+        "label": "Kyiv Independent: Ryazan refinery strike",
+        "url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/"
+      },
+      {
+        "label": "Al Jazeera: Russian attacks on Zaporizhzhia kill 4",
+        "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+      },
+      {
+        "label": "Euronews: at least six tankers hit near Hormuz",
+        "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+      },
+      {
+        "label": "gCaptain: three more ships attacked",
+        "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/"
+      },
+      {
+        "label": "Arutz Sheva: Katz claims Eisenkot blocked strike",
+        "url": "https://www.israelnationalnews.com/news/439137"
+      },
+      {
+        "label": "Al Jazeera: Israeli attacks kill 4 in Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+      },
+      {
+        "label": "Al Jazeera: Houthis claim strikes on Saudi power stations",
+        "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+      },
+      {
+        "label": "Washington Post (AP): army drone strikes kill 160 at Darfur camp",
+        "url": "https://www.washingtonpost.com/world/2026/12/15/sudan-military-drone-strikes-paramilitary-camp-darfur/13e8d880-f887-11f1-bec4-04625276562d_story.html"
+      },
+      {
+        "label": "UPI: US strike kills 4 on suspected drug boat",
+        "url": "https://www.upi.com/Top_News/US/2026/12/20/4-killed-caribbean-boat/3201797778468"
+      },
+      {
+        "label": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
+        "url": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026"
+      },
+      {
+        "label": "BleepingComputer: Justice Department confirms cyberattack",
+        "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+      },
+      {
+        "label": "The Record: Akira ransomware takedown",
+        "url": "https://therecord.media/akira-ransomware-takedown"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "title": "Weekly briefing: a new Israeli prime minister, dueling mine claims in Hormuz, and a Microsoft flaw under mass attack",
     "summary": "December seventh to fourteenth: Gadi Eisenkot replaces Benjamin Netanyahu; an LNG carrier burns in the Strait of Hormuz while Iran claims five mine strikes that Central Command calls false; Iran says a US strike hit Hengam Island and targets a US drone centre in Kuwait; Putin vows to take all of Zaporizhzhia as Russia and Ukraine trade strikes; the USS George Washington is home in Japan; and a critical Microsoft server flaw is exploited worldwide.",
@@ -894,7 +965,7 @@
     "date": "2026-11-07",
     "title": "'Minor strikes', a task force called Iron Gate, and missiles on Kyiv's Northern Bridge",
     "summary": "Trump announces 'minor' US strikes on Iranian air defences as Central Command sets up Task Force Iron Gate against Iran's land routes and offers a reward for nuclear intelligence, Russian missiles hit Kyiv's Northern Bridge ahead of the Abu Dhabi talks, Ukraine strikes the Saratov and Afipsky refineries, and reported strikes in Lebanon and Yemen.",
-    "audio": "podcast/episodes/2026-11-07.mp3",
+    "audio": null,
     "script": "podcast/scripts/2026-11-07.json",
     "duration": 297,
     "bytes": 1782539,
