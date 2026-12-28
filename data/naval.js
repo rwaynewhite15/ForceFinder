@@ -8,8 +8,9 @@
 //             low    = not covered by recent reporting; shown at homeport/yard
 // The uncertainty ring drawn on the globe scales with confidence.
 // w = Wikipedia article title, used to fetch the ship's photo.
-window.FF_NAVAL_AS_OF = "2026-12-14";
+window.FF_NAVAL_AS_OF = "2026-12-21";
 window.FF_NAVAL_SOURCES = [
+  { label: "USNI News Fleet & Marine Tracker (Dec. 21, 2026)", url: "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026" },
   { label: "USNI News Fleet & Marine Tracker (Dec. 14, 2026)", url: "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026" },
   { label: "TWZ: Carrier Tracker December 14, 2026", url: "https://www.twz.com/sea/navys-only-forward-deployed-carrier-uss-george-washington-returns-to-japan-after-combat-ops-against-iran" },
   { label: "Stars and Stripes: USS George Washington returns to Japan after 204-day patrol (Dec. 12, 2026)", url: "https://www.stripes.com/branches/navy/2026-12-12/uss-george-washington-returns-japan-23735667.html" },
@@ -49,8 +50,8 @@ window.FF_NAVAL_SOURCES = [
 
 window.FF_NAVAL = [
   // ---------------- Aircraft carriers ----------------
-  { n: "USS Nimitz (CVN-68)", w: "USS Nimitz", t: "carrier", lat: 36.6, lon: -75.0, conf: "medium", status: "Underway for training", area: "Atlantic Ocean",
-    d: "Final years of service; used mainly for training ahead of planned deactivation in 2027. Got underway for training Oct. 27 and listed underway in the Atlantic on RANE's Nov. 5 naval map." },
+  { n: "USS Nimitz (CVN-68)", w: "USS Nimitz", t: "carrier", lat: 36.946, lon: -76.330, conf: "high", status: "In port", area: "Naval Station Norfolk, VA",
+    d: "Final years of service, used mainly for training ahead of planned deactivation in 2027. The Dec. 7 USNI tracker had it departing Norfolk for the western Atlantic, and the Dec. 14 tracker reported it back in Norfolk." },
   { n: "USS Dwight D. Eisenhower (CVN-69)", w: "USS Dwight D. Eisenhower", t: "carrier", lat: 36.3, lon: -74.3, conf: "medium", status: "Work-ups", area: "Virginia Capes operating area (est.)",
     d: "Departed Naval Station Norfolk Oct. 24 for pre-deployment work-ups; listed underway in the Atlantic on RANE's Nov. 5 naval map." },
   { n: "USS Carl Vinson (CVN-70)", w: "USS Carl Vinson", t: "carrier", lat: 32.699, lon: -117.215, conf: "low", status: "Not in recent reporting", area: "Homeport: NAS North Island, San Diego",
@@ -73,8 +74,8 @@ window.FF_NAVAL = [
     d: "In a planned maintenance period at Norfolk Naval Shipyard since July, after a 326-day deployment that ended in May." },
 
   // ---------------- Amphibious assault ships ----------------
-  { n: "USS Tripoli (LHA-7)", w: "USS Tripoli (LHA-7)", t: "amphib", lat: 33.160, lon: 129.716, conf: "medium", status: "Forward-deployed — in port", area: "Sasebo, Japan",
-    d: "Forward-deployed amphibious assault ship; reported in port in Sasebo (Oct. 5 tracker)." },
+  { n: "USS Tripoli (LHA-7)", w: "USS Tripoli (LHA-7)", t: "amphib", lat: 33.160, lon: 129.716, conf: "high", status: "Forward-deployed — in port", area: "Sasebo, Japan",
+    d: "Forward-deployed amphibious assault ship; the Dec. 21 USNI tracker lists it in port in Sasebo." },
   { n: "USS Makin Island (LHD-8) ARG / 13th MEU", w: "USS Makin Island", t: "amphib", lat: 15.0, lon: 62.0, conf: "low", status: "Deployed — Middle East operations", area: "CENTCOM area (est., Arabian Sea)",
     d: "Arrived in Central Command's area on Dec. 6; TWZ reports it has relieved the Boxer Amphibious Ready Group, with the turnover likely around Dec. 3–4 based on Navy imagery, though the Navy did not announce it. Exact position not published; the point is an estimate." },
 ];

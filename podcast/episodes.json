@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "Weekly briefing: a Christmas truce that mostly held, a deadly Christmas Eve at sea, and Hezbollah's commander killed",
+    "summary": "December twenty-first to twenty-eighth: Russia's barrage on the eve of the Christmas truce kills seventeen, the forty-eight-hour truce largely holds for long-range strikes, and both sides resume attacks; two seafarers die on a tanker off Oman as attacks on Gulf shipping continue; Israel kills Hezbollah's military chief near Beirut; Houthi missile debris kills two in Riyadh; and ransomware hits Poland's Orlen.",
+    "audio": "podcast/episodes/2026-12-28.mp3",
+    "script": "podcast/scripts/2026-12-28.json",
+    "duration": 517,
+    "bytes": 3102617,
+    "sources": [
+      {
+        "label": "ABC News (AP): Russian barrage on eve of Christmas ceasefire kills 17",
+        "url": "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296"
+      },
+      {
+        "label": "Kyiv Post: nearly 7,400 ceasefire violations alleged",
+        "url": "https://www.kyivpost.com/post/94001"
+      },
+      {
+        "label": "Al Jazeera: Russia says ceasefire holding",
+        "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+      },
+      {
+        "label": "PBS (AP): Russia hits Kyiv after Christmas truce ends",
+        "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1"
+      },
+      {
+        "label": "Kyiv Independent: Ukraine strikes Russian plant with domestic missiles",
+        "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
+      },
+      {
+        "label": "Marine Insight: IMO confirms two seafarers dead aboard Al Tarf",
+        "url": "https://marineinsight.com/al-tarf-tanker-two-seafarers-dead-oman"
+      },
+      {
+        "label": "gCaptain: deadly Christmas attacks on shipping",
+        "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
+      },
+      {
+        "label": "Euronews: Iran says four tankers hit sea mines",
+        "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+      },
+      {
+        "label": "Iran International: US push for direct talks unanswered",
+        "url": "https://iranintl.com/en/202612273098"
+      },
+      {
+        "label": "Al Jazeera: Israeli strike kills Hezbollah chief of staff",
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+      },
+      {
+        "label": "NPR: Israel kills Hezbollah military chief",
+        "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+      },
+      {
+        "label": "The National: Houthi missile debris kills two in Riyadh",
+        "url": "https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh"
+      },
+      {
+        "label": "Cyprus Mail (Reuters): drone strike on Taiz school",
+        "url": "https://cyprus-mail.com/2026/12/26/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says"
+      },
+      {
+        "label": "The Record: Polish energy giants report cyberattacks",
+        "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+      },
+      {
+        "label": "TechCrunch: Vodafone cyberattack",
+        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "title": "Weekly briefing: holiday truces agreed, the Kerch Bridge hit again, and a 'new phase' in Hormuz",
     "summary": "December fourteenth to twenty-first: Russia and Ukraine agree three forty-eight-hour holiday ceasefires as Ukraine strikes the Kerch Bridge and Russian refineries and Russia pounds Zaporizhzhia; Iran's Revolutionary Guard declares a new phase of control in Hormuz as more tankers burn; the Houthis threaten Saudi Red Sea ports; an army drone strike in Darfur reportedly kills one hundred and sixty fighters; and the government breaches tied to a Microsoft server flaw widen.",
@@ -882,7 +953,7 @@
     "date": "2026-11-08",
     "title": "A blockade runner disabled, tankers burning off Khasab, and missiles over Riyadh",
     "summary": "US forces disable the bulk carrier Huda as it tries to run the blockade, a tanker's crew abandons ship off Khasab and Iran claims three more tankers ablaze, Iran waves off Task Force Iron Gate, Russia hits Ukraine's grid and claims strikes on cargo ships near Odesa, Ukraine hits Oryol, and missile debris damages an Aramco building in Riyadh.",
-    "audio": "podcast/episodes/2026-11-08.mp3",
+    "audio": null,
     "script": "podcast/scripts/2026-11-08.json",
     "duration": 413,
     "bytes": 2478485,
