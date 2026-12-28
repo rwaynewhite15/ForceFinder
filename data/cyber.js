@@ -15,24 +15,40 @@
 //        not-cyber  (investigators found no sign of a cyberattack)
 // Points mark the affected organisation's location; for attacks without one place (ships at sea,
 // many countries) the point is symbolic and `cc` says so. Entries are kept for 60 days.
-window.FF_CYBER_AS_OF = "2026-12-21";
+window.FF_CYBER_AS_OF = "2026-12-28";
 
 // Short situation note shown at the top of the Cyber section.
 window.FF_CYBER_STATUS = {
-  headline: "Fallout from the NemesIIS intrusions widens; police disrupt the Akira ransomware network",
+  headline: "Ransomware hits Polish energy; telecom breaches in the UK and Canada; no new state attribution",
   points: [
-    { text: "Reuters reported that attacker data name NASA, the Energy Department and the Patent Office among about 80 government victims of the NemesIIS campaign; Kentucky and the Justice Department confirmed intrusions, but NASA has not, and no government has attributed the attacks.",
-      src: [{ label: "The Next Web (Reuters)", url: "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis" },
-            { label: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/" }] },
-    { text: "Europol and Eurojust said a 12-country operation seized or disrupted more than 300 Akira ransomware servers and domains and arrested a suspected hosting provider in Romania. They did not say the group was shut down.",
-      src: [{ label: "The Record", url: "https://therecord.media/akira-ransomware-takedown" },
-            { label: "Eurojust", url: "https://www.eurojust.europa.eu/news/targeted-action-against-akira-global-ransomware-threat" }] },
-    { text: "Claims that AI tools alone are behind the government breaches go beyond the evidence: researchers say the attackers' Chinese-language notes and use of the Artex framework are leads, not attribution.",
-      src: [{ label: "Dark Reading", url: "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks" }] },
+    { text: "Poland said ransomware hit state oil company Orlen, disrupting card payments at petrol stations in several countries, while utility Tauron reported unauthorised access. Orlen's spokesperson said the attack likely came from the east, but neither incident has been formally attributed.",
+      src: [{ label: "The Record", url: "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions" },
+            { label: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/" }] },
+    { text: "Vodafone UK and Rogers in Canada disclosed breaches of customer data in late December. Neither said how attackers got in or named a suspect.",
+      src: [{ label: "TechCrunch", url: "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/" },
+            { label: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/" }] },
+    { text: "US officials have still not attributed the NemesIIS government intrusions; the FBI and CISA warnings on AI attack frameworks name tools, not a country.",
+      src: [{ label: "Federal News Network", url: "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/" }] },
   ],
 };
 
 window.FF_CYBER = [
+  { date: "2026-12-22", title: "Vodafone UK breach exposes data of up to 25,000 customers", kind: "intrusion", sector: "Telecoms",
+    actor: "Unknown", attr: "unknown", cc: "Newbury, United Kingdom", lat: 51.40, lon: -1.32,
+    d: "Vodafone UK found unauthorised access on Dec. 22, took affected systems offline and notified fewer than 25,000 customers on Dec. 27; customer notices list contact details, partial card details and some bank account numbers. It said services were not disrupted and has not said how the intruder got in.",
+    src: [{ label: "TechCrunch", url: "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/" },
+          { label: "ISPreview", url: "https://www.ispreview.co.uk/index.php/2026/12/vodafone-uk-confirms-data-breach-of-some-customer-details.html" }] },
+  { date: "2026-12-20", title: "Rogers discloses breach of internet and TV customer data", kind: "intrusion", sector: "Telecoms",
+    actor: "Unknown", attr: "unknown", cc: "Toronto, Canada", lat: 43.65, lon: -79.38,
+    d: "Rogers said it discovered on Dec. 20 that an internal system used to support internet and TV customers in Ontario, New Brunswick and Newfoundland was compromised, exposing names, addresses, emails, phone numbers and account numbers but not card numbers or passwords. It has not said how many were affected.",
+    src: [{ label: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/" },
+          { label: "SC World", url: "https://www.scworld.com/brief/rogers-communications-reports-data-breach-affecting-customer-information" }] },
+  { date: "2026-12-17", title: "Ransomware hits Poland's Orlen; Tauron reports intrusion", kind: "ransomware", sector: "Energy",
+    actor: "Unknown (Orlen suspects Russia)", attr: "suspected", cc: "Płock, Poland", lat: 52.55, lon: 19.70,
+    d: "Poland's digital affairs minister said ransomware hit Orlen, disrupting card payments at its petrol stations, closing its networks in Lithuania and Slovakia temporarily and suspending its gas trading; utility Tauron reported unauthorised access to two retail subsidiaries' systems. Poland's energy minister said Orlen suspected Russia, but the government said there was no information linking the two incidents and neither has been formally attributed.",
+    src: [{ label: "The Record", url: "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions" },
+          { label: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/" },
+          { label: "Notes from Poland", url: "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/" }] },
   { date: "2026-12-16", title: "Justice Department confirms hack of legacy emergency alert system", kind: "intrusion", sector: "Government",
     actor: "Unknown", attr: "unknown", cc: "Washington, United States", lat: 38.89, lon: -77.03,
     d: "The Justice Department confirmed that a legacy system used to send emergency notifications to its staff was hacked and taken offline, saying it was already being decommissioned and caused no significant disruption. Reports linked the intrusion to the NemesIIS campaign and said attacker logs showed access to staff phone numbers and messages; the department has not confirmed data theft or the entry point.",
@@ -177,10 +193,4 @@ window.FF_CYBER = [
     actor: "Belarusian Cyber Partisans, Silent Crow (claimed)", attr: "claimed", cc: "Moscow, Russia", lat: 55.75, lon: 37.60,
     d: "Rosstat admitted a breach between Oct. 29 and Nov. 1; the Belarusian Cyber Partisans and Silent Crow claim to have taken about 23 TB of data, including war casualty figures, which Rosstat has not confirmed.",
     src: [{ label: "TechRadar", url: "https://www.techradar.com/pro/security/russian-federal-state-statistics-service-says-it-was-hit-by-massive-cyberattack-hackers-steal-23tb-of-data-including-ukraine-war-casualty-figures" }] },
-  { date: "2026-10-22", title: "European Commission confirms AI-assisted cyberattack and data breach", kind: "intrusion", sector: "Government",
-    actor: "Unknown", attr: "unknown", cc: "Brussels, Belgium", lat: 50.84, lon: 4.38,
-    d: "Detected Oct. 22 and disclosed in November (date shown is detection): the Commission said a campaign using a publicly available AI tool disrupted services including its Sysper HR platform, and later confirmed names and email addresses of EU Academy users were exposed. It has not named an attacker; press reports of a possible China link rest on the tool used.",
-    src: [{ label: "SecurityWeek", url: "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/" },
-          { label: "SecurityWeek", url: "https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/" },
-          { label: "Help Net Security", url: "https://www.helpnetsecurity.com/2026/11/20/european-commission-ai-generated-cyberattack-publicly-available-tool/" }] },
 ];
